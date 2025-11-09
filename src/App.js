@@ -1,7 +1,6 @@
 import "./App.css";
 import React, { useState, useEffect } from "react";
 import data from "./data.js";
-import edit from "./edit.svg";
 import Modal from "./components/modal/Modal.js";
 
 function App() {
